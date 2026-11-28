@@ -1,8 +1,8 @@
 minecraft:overworld
-antarchy:cavaryn
-antarchy:elythia
-antarchy:thoraxis
-minecraft:the_nether
 echoes:timeless
 minecraft:the_end
+antarchy:cavaryn
+antarchy:thoraxis
+antarchy:elythia
+minecraft:the_nether
 ae2:spatial_storage
