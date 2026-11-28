@@ -127,6 +127,7 @@
     "tooltip.always.vista.viewfinder.0": "Captures live footage of the pointed area when linked with a Hollow Cassette",
     "tooltip.always.vista.hollow_cassette.0": "Right click on a viewfinder to link",
     "tooltip.always.industrialhellscape.cassette_player.0": "Decorative. Use a television to play Cassettes.",
+    "tooltip.always.abyssal_decor.cave_taco.0": "'Food' purchased from the <ltcolor>c=77c9c0;c=61b0a7;c=498f87;p=6;w=5;Moonlit Company</ltcolor>.",
 
     "block.scp.rubber_duck": "Abnormality T-009",
     "tooltip.always.scp.rubber_duck.0": "Name: <ltcolor>c=77c9c0;c=61b0a7;c=498f87;p=6;w=5;Rubber Duck</ltcolor>",
@@ -182,7 +183,7 @@
     "messages.scp.containment_unit.evolving": "%s IS EVOLVING. EVACUATE THE CONTAINMENT UNIT IMMEDIATELY.",
     "messages.scp.containment_unit.forced_evolving": "%s IS FORCEFULLY EVOLVING. EVACUATE THE FACILITY IMMEDIATELY.",
     "messages.scp.containment_unit.breach": "%s IS BREACHING AT [x:%s/y:%s/z:%s]. SUPPRESS IMMEDIATELY.",
-
+    "messages.scp.general.containment_unit_contaimination": "%s's CONTAINMENT UNIT IS DESTABILIZING FROM CONTAMINATION. REMOVE BLOCKS IN ITS VICINITY IMMEDIATELY.",
     "messages.scp.eraserhead.no_xp": "You don't have enough experience I'm afraid...",
     "messages.scp.eraserhead.cannot_enchant": "I can't do anything with that...",
     "messages.scp.eraserhead.death": "You already have %s... Are you trying to cheat me?",

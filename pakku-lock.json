@@ -6217,16 +6217,20 @@
             ]
         },
         {
-            "pakku_id": "k02YmWfeofB3dp5p",
+            "pakku_id": "EyAtz4GFZtYqpLMT",
             "type": "MOD",
+            "side": "BOTH",
             "slug": {
-                "curseforge": "timeless-echoes"
+                "curseforge": "timeless-echoes",
+                "modrinth": "timeless-echoes"
             },
             "name": {
-                "curseforge": "Timeless Echoes"
+                "curseforge": "Timeless Echoes",
+                "modrinth": "Timeless Echoes"
             },
             "id": {
-                "curseforge": "1660408"
+                "curseforge": "1660408",
+                "modrinth": "u4Vtajtq"
             },
             "files": [
                 {
@@ -6249,6 +6253,27 @@
                     "required_dependencies": [],
                     "size": 1898078,
                     "date_published": "2026-10-20T20:03:54.937Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "echoes-0.6-NEOFORGE-1.21.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/u4Vtajtq/versions/mCGh4gUN/echoes-0.6-NEOFORGE-1.21.1.jar",
+                    "id": "mCGh4gUN",
+                    "parent_id": "u4Vtajtq",
+                    "hashes": {
+                        "sha512": "3eb6563e6c72fce32d9b1d5dfe6f35cac8dd1181cc60e7cbf4c2aa99df845b61f13a07160dcd5c44a4ed71330aca48a93db7deb6fd6855da0295458b6023ad50",
+                        "sha1": "ba968ae8df689030182ec52d2e3e342b573ad103"
+                    },
+                    "required_dependencies": [],
+                    "size": 1898078,
+                    "date_published": "2026-10-20T20:04:09.867057Z"
                 }
             ]
         },

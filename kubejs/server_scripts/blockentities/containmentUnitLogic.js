@@ -326,7 +326,10 @@ BlockEvents.blockEntityTick('scp:containment_unit', e => {
         }
         if (!validContainmentUnit) {
             server.runCommandSilent(`playsound scguns:item.pistol.reload block @a ${x} ${y} ${z} 1 0.5`);
-            if (Math.random() < 0.1) global.increaseUnitCounter(level, block, abnormalityName, nbt);
+            if (Math.random() < 0.1) {     
+                global.tellTeam(server, level, teamName, Text.translatable("messages.scp.general.containment_unit_contaimination", global.getFullAbnormalityName(nbt.data, "???")).gold())
+                global.increaseUnitCounter(level, block, abnormalityName, nbt);
+            }
         }
 
     }

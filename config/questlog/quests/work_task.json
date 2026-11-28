@@ -25,6 +25,11 @@
       "type": "questlog:item",
       "item": "scp:verdant_hallway_expansion_card",
       "count": 1
+    },
+    {
+      "type": "questlog:item",
+      "item": "abyssal_decor:cave_taco",
+      "count": 8
     }
   ]
 }
