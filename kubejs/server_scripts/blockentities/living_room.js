@@ -33,6 +33,7 @@ BlockEvents.blockEntityTick('scp:living_room', (e) => {
         })
     }
     nearbyPlayers.forEach((player) => {
-        player.teleportTo("minecraft:overworld", block.x, y + 1, block.z, 0, 0)
+        if (Number(nbt.data.getInt("enterTime")) % 4 == 0) player.teleportTo("minecraft:overworld", block.x, y + 1, block.z, 0, 0)
+        player.potionEffects.add('minecraft:slowness', 21, 9);
     })
 });

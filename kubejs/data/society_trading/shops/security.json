@@ -3,8 +3,13 @@
 	"name": {
 		"translate": "shop.scp.security"
 	},
-	"texture": "security:textures/item/security",
-	"display_type": "thin",
+	"appearance": {
+		"texture": "security:textures/item/security",
+		"display_type": "thin",
+		"purchase_sound": "companions:coin_clatter",
+		"purchase_sound_volume": 0.5,
+		"vary_purchase_sound": false
+	},
 	"hidden_from_selector": false,
 	"jei_catalyst": {
 		"id": "supplementaries:cannon"

@@ -3,8 +3,13 @@
 	"name": {
 		"translate": "shop.scp.facility"
 	},
-	"texture": "facility:textures/item/facility",
-	"display_type": "thin",
+	"appearance": {
+		"texture": "facility:textures/item/facility",
+		"display_type": "thin",
+		"purchase_sound": "companions:coin_clatter",
+		"purchase_sound_volume": 0.5,
+		"vary_purchase_sound": false
+	},
 	"hidden_from_selector": false,
 	"jei_catalyst": {
 		"id": "scp:verdant_hallway_expansion_card"
@@ -173,6 +178,18 @@
 			},
 			"stage_required": "amber_level",
 			"trade_id": "facility_scp_room_abnormality_expansion_room_card"
+		},
+		{
+			"offer": {
+				"id": "industrialhellscape:retro_computer",
+				"count": 1
+			},
+			"request": {
+				"id": "numismatics:sprocket",
+				"count": 1
+			},
+			"numismatics_cost": 16,
+			"trade_id": "facility_industrialhellscape_retro_computer"
 		},
 		{
 			"offer": {

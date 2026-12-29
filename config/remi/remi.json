@@ -10,6 +10,8 @@
   "tabIconSize": 16,
   "syncSelectedCreativeModeTab": true,
   "showCreativeTabNameInSearchbar": true,
+  "switchToSearchTabWhenSearching": true,
+  "rememberCreativeTabPosition": true,
   "maxSidebarTabs": 0,
   "disabledCreativeModeTabs": [
     "minecraft:op_blocks"

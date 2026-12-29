@@ -1,0 +1,2 @@
+#Enable clientside message when joining a world.
+enable_server_join_message = false

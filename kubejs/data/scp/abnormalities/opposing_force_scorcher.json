@@ -2,7 +2,7 @@
 	"name": {
 		"translate": "abnormality.opposing_force.scorcher.name"
 	},
-	"tier": "amber",
+	"tier": "maroon",
 	"preferences": {
 		"violence": 1,
 		"insight": 3,

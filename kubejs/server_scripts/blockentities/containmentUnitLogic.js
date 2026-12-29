@@ -1,7 +1,7 @@
 const scpPool = new Map([
     ["verdant", ["hedges_bestiary:skib", "companions:living_candle", "minecraft:pig", "creaturefeature:pathogen", "minecraft:villager", "minecraft:goat", "minecraft:frog", "minecraft:chicken", "opposing_force:mushy", "hedges_bestiary:goph"]],
-    ["amber", ["minecraft:ravager", "antarchy:jerry", "antarchy:rolly_polly", "antarchy:stink_bug", "creaturefeature:sinister", "minecraft:spider", "minecraft:polar_bear", "minecraft:breeze", "minecraft:turtle", "creaturefeature:beauty", "companions:illager_golem", "peaceless:shade", "netherman:statue_entity", "companions:hostile_puppet_glove", "opposing_force:scorcher", "antarchy:spit_bug"]],
-    ["maroon", ["antarchy:basilisk", "antarchy:elka", "antarchy:mantis", "antarchy:worm", "antarchy:crawling_blight", "antarchy:flytrap", "netherman:statue_bossunit", "scguns:viventrum", "netherman:manipulator", "minecraft:rabbit", "netherman:ghastly", "scguns:dissident", "antarchy:wasp", "minecraft:allay", "peaceless:mimic"]],
+    ["amber", ["minecraft:ravager", "antarchy:jerry", "antarchy:rolly_polly", "antarchy:stink_bug", "creaturefeature:sinister", "minecraft:spider", "minecraft:polar_bear", "minecraft:breeze", "minecraft:turtle", "creaturefeature:beauty", "companions:illager_golem", "peaceless:shade", "netherman:statue_entity", "companions:hostile_puppet_glove", "antarchy:wasp", "antarchy:spit_bug"]],
+    ["maroon", ["antarchy:basilisk", "antarchy:elka", "antarchy:mantis", "antarchy:worm", "antarchy:crawling_blight", "antarchy:flytrap", "netherman:statue_bossunit", "scguns:viventrum", "netherman:manipulator", "minecraft:rabbit", "netherman:ghastly", "opposing_force:scorcher", "scguns:dissident", "minecraft:allay", "peaceless:mimic"]],
     ["indigo", ["creaturefeature:detritus", "minecraft:witch", "antarchy:stratoshark", "opposing_force:dicer", "netherman:guardian", "antarchy:lucid", "antarchy:vortex", "netherman:doctor"]]
 ])
 
@@ -326,7 +326,7 @@ BlockEvents.blockEntityTick('scp:containment_unit', e => {
         }
         if (!validContainmentUnit) {
             server.runCommandSilent(`playsound scguns:item.pistol.reload block @a ${x} ${y} ${z} 1 0.5`);
-            if (Math.random() < 0.1) {     
+            if (Math.random() < 0.1) {
                 global.tellTeam(server, level, teamName, Text.translatable("messages.scp.general.containment_unit_contaimination", global.getFullAbnormalityName(nbt.data, "???")).gold())
                 global.increaseUnitCounter(level, block, abnormalityName, nbt);
             }

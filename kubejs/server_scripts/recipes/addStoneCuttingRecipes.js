@@ -19,18 +19,18 @@ ServerEvents.tags('item', event => {
     event.add('scp:bright_iron', ['abyssal_decor:iron_panel', 'abyssal_decor:iron_panel_stairs', 'abyssal_decor:iron_panel_slab', 'abyssal_decor:iron_panel_wall', 'abyssal_decor:iron_dish', 'abyssal_decor:iron_vent_trapdoor', 'abyssal_decor:iron_push_door', 'abyssal_decor:iron_duct', 'abyssal_decor:iron_pillar', 'abyssal_decor:corrugated_iron', 'abyssal_decor:iron_truss', 'abyssal_decor:ornate_iron_bars', 'abyssal_decor:big_iron_sconce', 'abyssal_decor:iron_sconce', 'abyssal_decor:small_clean_bars_corner', 'abyssal_decor:small_clean_iron_bars', 'abyssal_decor:pearly_glass_pane_iron', 'abyssal_decor:pearly_glass_block_iron', 'abyssal_decor:iron_spire', 'abyssal_decor:iron_barrier_base', 'abyssal_decor:iron_lamp_item', 'scguns:treated_iron_lamp'])
     event.add('scp:dull_iron', ['abyssal_decor:dull_iron_panel', 'abyssal_decor:dull_iron_panel_stairs', 'abyssal_decor:dull_iron_panel_slab', 'abyssal_decor:dull_iron_panel_wall', 'abyssal_decor:dull_iron_beam', 'abyssal_decor:iron_lantern_off', 'abyssal_decor:dull_iron_bars', 'abyssal_decor:ornate_dull_iron_bars', 'abyssal_decor:small_dull_iron_bars', 'abyssal_decor:small_dull_bars_corner', 'abyssal_decor:dull_iron_truss', 'abyssal_decor:dull_iron_sconce', 'abyssal_decor:big_dull_iron_sconce', 'abyssal_decor:dull_iron_door', 'abyssal_decor:dull_iron_trapdoor', 'abyssal_decor:ornate_dull_iron_trapdoor', 'abyssal_decor:dull_iron_vent_trapdoor', 'abyssal_decor:dull_iron_bar_door', 'abyssal_decor:dull_iron_bar_trapdoor', 'abyssal_decor:dull_iron_railing_trapdoor', 'abyssal_decor:iron_ball_item', 'abyssal_decor:dull_iron_post', 'abyssal_decor:dull_iron_brace', 'abyssal_decor:iron_skull_decal', 'abyssal_decor:iron_sewer_grate', 'abyssal_decor:big_iron_grate', 'abyssal_decor:coil_lantern'])
     event.add('scp:sign', ['minecraft:oak_sign', 'minecraft:spruce_sign', 'minecraft:birch_sign', 'minecraft:jungle_sign', 'minecraft:acacia_sign', 'minecraft:dark_oak_sign', 'minecraft:mangrove_sign', 'minecraft:cherry_sign', 'minecraft:bamboo_sign', 'minecraft:crimson_sign', 'minecraft:warped_sign', 'antarchy:ouranwood_sign', 'antarchy:peach_sign', 'antarchy:truffalo_sign', 'antarchy:royal_sign', 'antarchy:nadir_sign', 'minecraft:oak_hanging_sign', 'minecraft:spruce_hanging_sign', 'minecraft:birch_hanging_sign', 'minecraft:jungle_hanging_sign', 'minecraft:acacia_hanging_sign', 'minecraft:dark_oak_hanging_sign', 'minecraft:mangrove_hanging_sign', 'minecraft:cherry_hanging_sign', 'minecraft:bamboo_hanging_sign', 'minecraft:crimson_hanging_sign', 'minecraft:warped_hanging_sign', 'antarchy:ouranwood_hanging_sign', 'antarchy:peach_hanging_sign', 'antarchy:truffalo_hanging_sign', 'antarchy:royal_hanging_sign', 'antarchy:nadir_hanging_sign', 'supplementaries:way_sign_oak', 'supplementaries:way_sign_spruce', 'supplementaries:way_sign_birch', 'supplementaries:way_sign_jungle', 'supplementaries:way_sign_acacia', 'supplementaries:way_sign_dark_oak', 'supplementaries:way_sign_mangrove', 'supplementaries:way_sign_cherry', 'supplementaries:way_sign_bamboo', 'supplementaries:way_sign_crimson', 'supplementaries:way_sign_warped', 'supplementaries:antarchy/way_sign_ouranwood', 'supplementaries:antarchy/way_sign_peach', 'supplementaries:antarchy/way_sign_royal', 'supplementaries:antarchy/way_sign_truffalo', 'supplementaries:abyssal_decor/way_sign_blackwood', 'supplementaries:abyssal_decor/way_sign_cinnamon', 'supplementaries:abyssal_decor/way_sign_white_wood']);
-
+    event.add('scp:logic_components', ['little_big_redstone:and_gate','little_big_redstone:not_gate', 'little_big_redstone:nand_gate', 'little_big_redstone:or_gate', 'little_big_redstone:nor_gate', 'little_big_redstone:xor_gate', 'little_big_redstone:sequencer', 'little_big_redstone:pulse_throttler', 'little_big_redstone:selector', 'little_big_redstone:randomizer', 'little_big_redstone:comparator', 'little_big_redstone:calculator', 'little_big_redstone:t_flip_flop', 'little_big_redstone:rs_nor_latch', 'little_big_redstone:debugger', 'little_big_redstone:io', 'little_big_redstone:reader', 'little_big_redstone:tag', 'little_big_redstone:battery']);
     [
         "verdant",
         "amber",
         "maroon",
         "indigo",
     ].forEach(color => {
-        event.add(`scp:${color}_hallway_card`, `scp:${color}_hallway_expansion_card`);
-        ["left", "right", "t_intersection", "cross_intersection", "dead_end"].forEach((direction) => {
-            event.add(`scp:${color}_hallway_card`, `scp:${color}_hallway_${direction}_expansion_card`);
-        })
-    });
+            event.add(`scp:${color}_hallway_card`, `scp:${color}_hallway_expansion_card`);
+            ["left", "right", "t_intersection", "cross_intersection", "dead_end"].forEach((direction) => {
+                event.add(`scp:${color}_hallway_card`, `scp:${color}_hallway_${direction}_expansion_card`);
+            })
+        });
 })
 
 ServerEvents.recipes((event) => {
@@ -58,6 +58,7 @@ ServerEvents.recipes((event) => {
     stonecuttingSwitching('#scp:dull_iron');
     stonecuttingSwitching('#scp:blood');
     stonecuttingSwitching('#scp:sign');
+    stonecuttingSwitching('#scp:logic_components');
     [
         "verdant",
         "amber",
