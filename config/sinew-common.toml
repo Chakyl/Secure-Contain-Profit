@@ -4,3 +4,13 @@ enableProgression = true
 fixLandRandomPos = true
 #Whether the Resistance effect should grant 20% Damage Reduction per level instead of using its vanilla damage calculation
 resistanceUsesDamageReduction = true
+#Whether mobs with elite variants can spawn as elites
+eliteMobs = false
+#The chance for a mob with an elite variant to spawn as an elite
+# Default: 0.01
+# Range: 0.0 ~ 1.0
+eliteMobChance = 0.01
+#How many in-game days a player has to go without sleeping before insanity lets them perceive spectral mobs tagged #sinew:triggered_by_insanity. 0 disables insanity
+# Default: 21
+# Range: 0 ~ 1000
+insanityDays = 21

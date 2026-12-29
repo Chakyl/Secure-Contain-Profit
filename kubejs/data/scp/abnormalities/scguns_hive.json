@@ -2,7 +2,7 @@
 	"name": {
 		"translate": "abnormality.scguns.hive.name"
 	},
-	"tier": "maroon",
+	"tier": "amber",
 	"preferences": {
 		"violence": 3,
 		"insight": 4,

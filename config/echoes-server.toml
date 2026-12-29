@@ -1,12 +1,28 @@
-#Adds ticks to the base duration of a level inside the Timeless.
-# Default: 0
-# Range: 0 ~ 9223372036854775807
-global_extra_timeless_duration = 0
 #Each level will multiply the loot drops by this amount
-# Default: 0.10000000149011612
+# Default: 0.1
 # Range: 0.0 ~ 3.4028234663852886E38
 global_extra_timeless_loot_drops = 0.10000000149011612
 #How many base rolls to do per chest
 # Default: 5
 # Range: > 0
 base_chest_rolls = 5
+#If true, players swap to a separate inventory inside the Timeless. If false, they keep the same inventory inside and outside.
+inventory_swap = true
+#If true, players can place blocks inside the Timeless.
+allow_block_placing = false
+#If true, players can break any block inside the Timeless. If false, only blocks tagged echoes:breakable_in_timeless can be broken.
+allow_block_breaking = false
+#If true, players can craft items inside the Timeless.
+allow_crafting = false
+#If true, players slowly regenerate health inside the Timeless like they would with a full hunger bar.
+natural_regeneration = false
+#Chance for a strike at the Gleemslate Anvil to give double temper progress.
+# Default: 0.1
+# Range: 0.0 ~ 1.0
+temper_double_chance = 0.1
+#If true, locked entries at the Gleemslate Anvil show how to unlock them.
+show_forge_unlocks = true
+#Seconds a closed portal takes to reopen. Feeding it an echo shard halves the time left.
+# Default: 900
+# Range: > 1
+portal_regen_time = 900

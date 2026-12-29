@@ -96,6 +96,14 @@
 		},
 		{
 			"type": "entry",
+			"id": "minecraft:bat"
+		},
+		{
+			"type": "entry",
+			"id": "opposing_force:pipsqueak"
+		},
+		{
+			"type": "entry",
 			"id": "hedges_bestiary:skib"
 		},
 		{
@@ -208,6 +216,14 @@
 		},
 		{
 			"type": "entry",
+			"id": "antarchy:wasp"
+		},
+		{
+			"type": "entry",
+			"id": "scguns:hive"
+		},
+		{
+			"type": "entry",
 			"id": "minecraft:ravager"
 		},
 		{
@@ -229,10 +245,6 @@
 		{
 			"type": "entry",
 			"id": "companions:hostile_puppet_glove"
-		},
-		{
-			"type": "entry",
-			"id": "opposing_force:scorcher"
 		},
 		{
 			"type": "entry",
@@ -285,14 +297,6 @@
 		{
 			"type": "entry",
 			"id": "netherman:gilded_golem"
-		},
-		{
-			"type": "entry",
-			"id": "antarchy:wasp"
-		},
-		{
-			"type": "entry",
-			"id": "scguns:hive"
 		},
 		{
 			"type": "entry",
@@ -357,6 +361,10 @@
 		{
 			"type": "entry",
 			"id": "opposing_force:gusher"
+		},
+		{
+			"type": "entry",
+			"id": "opposing_force:scorcher"
 		},
 		{
 			"type": "entry",

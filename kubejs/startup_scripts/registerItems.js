@@ -6,7 +6,7 @@ StartupEvents.registry("item", (e) => {
   e.create("scp:soul_needle");
   e.create("scp:black_opal");
   e.create("scp:tubasmoke_stick");
-
+  e.create("scp:deaths_dynamic_shroud");
   const createLockCards = (type) => {
     e.create(`scp:${type}_hallway_expansion_card`).texture(`scp:item/cards/${type}/${type}_hallway_expansion_card`).maxStackSize(4);
     ["left", "right", "t_intersection", "cross_intersection", "dead_end"].forEach((direction) => {
@@ -26,7 +26,7 @@ StartupEvents.registry("item", (e) => {
 
   e.create(`scp:warehouse_expansion_card`).texture(`scp:item/cards/warehouse_expansion_card`).maxStackSize(1);
   e.create(`scp:utility_expansion_room_card`).texture(`scp:item/cards/utility_room_card`).maxStackSize(1);
-  e.create(`scp:room_abnormality_expansion_room_card`).texture(`scp:item/cards/abnormal_room_card`).maxStackSize(1);
+  e.create(`scp:room_abnormality_expansion_room_card`).texture(`scp:item/cards/abnormal_room_card`).displayName("Room Abnormality Expansion Card").maxStackSize(1);
 
   [
     "verdant",
@@ -36,7 +36,19 @@ StartupEvents.registry("item", (e) => {
   ].forEach((color) => {
     e.create(`scp:${color}_research`);
   });
-
-  e.create("scp:deaths_dynamic_shroud");
   e.create("scp:qliphoth_neutralizer");
+  // TODO: Include underscore case
+const capitalizEm = (str) => str.charAt(0).toUpperCase() + str.slice(1).toLowerCase();
+    [
+    "capitalism",
+    "cork",
+    "devo",
+    "lobotomy",
+    "stabilizer",
+    "tripwire",
+    "world_suppression"
+  ].forEach((implant) => {
+    e.create(`scp:tm_implant_${implant}`).texture(`scp:item/implants/${implant}`).displayName(`TM-I: ${implant == "world_suppression" ? "World Suppression" :capitalizEm(implant)}`);
+  });
+
 });

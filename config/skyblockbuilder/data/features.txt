@@ -219,6 +219,7 @@ antarchy:wormy_caves_mucus
 create:striated_ores_nether
 create:striated_ores_overworld
 create:zinc_ore
+creaturefeature:obelisk_key
 minecraft:acacia
 minecraft:amethyst_geode
 minecraft:azalea_tree

@@ -115,6 +115,43 @@
     "tooltip.always.scguns.flare_pistol.0": "Flare must not hit any blocks within a range of 10-16 to work",
     "tooltip.always.scguns.anthralite_respirator.0": "Prevents Sulfur Poisoning from most sources",
 
+    "tooltip.scp.utils.tm_implant": "<ltcolor>c=FEC701;c=BC7615;w=2;p=2.5;Thaumiel Mimicking Implant</ltcolor>",
+    "tooltip.scp.utils.tm_implant_info": "Up to 3 TM Implants can be applied to an abnormality.",
+    "tooltip.scp.utils.tm_implant_death": "<ltrotate>§4Destroyed after abnormality death</ltrotate>",
+
+    "tooltip.always.scp.tm_implant_capitalism.0": "Abnormality will drop x1.5 Enkephalin per harvest.",
+    "tooltip.always.scp.tm_implant_capitalism.1": "<ltlangkey>tooltip.scp.utils.tm_implant</ltlangkey>",
+    "tooltip.scp.tm_implant_capitalism.0": "<ltlangkey>tooltip.scp.utils.tm_implant_info</ltlangkey>",
+
+    "tooltip.always.scp.tm_implant_cork.0": "Abnormality will no longer gas negative effects when breaching.",
+    "tooltip.always.scp.tm_implant_cork.1": "<ltlangkey>tooltip.scp.utils.tm_implant</ltlangkey>",
+    "tooltip.scp.tm_implant_cork.0": "<ltlangkey>tooltip.scp.utils.tm_implant_info</ltlangkey>",
+
+    "tooltip.always.scp.tm_implant_devo.0": "Abnormality's research level will no longer increase past 3.",
+    "tooltip.always.scp.tm_implant_devo.1": "<ltlangkey>tooltip.scp.utils.tm_implant</ltlangkey>",
+    "tooltip.always.scp.tm_implant_devo.2": "<ltlangkey>tooltip.scp.utils.tm_implant_death</ltlangkey>",
+    "tooltip.scp.tm_implant_devo.0": "<ltlangkey>tooltip.scp.utils.tm_implant_info</ltlangkey>",
+
+    "tooltip.always.scp.tm_implant_lobotomy.0": "Removes the Abnormality's brain until it breaches.",
+    "tooltip.always.scp.tm_implant_lobotomy.1": "<ltlangkey>tooltip.scp.utils.tm_implant</ltlangkey>",
+    "tooltip.always.scp.tm_implant_lobotomy.2": "<ltlangkey>tooltip.scp.utils.tm_implant_death</ltlangkey>",
+    "tooltip.scp.tm_implant_lobotomy.0": "<ltlangkey>tooltip.scp.utils.tm_implant_info</ltlangkey>",
+
+    "tooltip.always.scp.tm_implant_stabilizer.0": "Prevents the Abnormality's Qlipoth counter from increasing.",
+    "tooltip.always.scp.tm_implant_stabilizer.1": "<ltlangkey>tooltip.scp.utils.tm_implant</ltlangkey>",
+    "tooltip.always.scp.tm_implant_stabilizer.2": "<ltrotate>§425%% chance to be destroyed when triggered</ltrotate>",
+    "tooltip.scp.tm_implant_stabilizer.0": "<ltlangkey>tooltip.scp.utils.tm_implant_info</ltlangkey>",
+
+    "tooltip.always.scp.tm_implant_tripwire.0": "Annihilates the Abnormality when it breaches.",
+    "tooltip.always.scp.tm_implant_tripwire.1": "<ltlangkey>tooltip.scp.utils.tm_implant</ltlangkey>",
+    "tooltip.always.scp.tm_implant_tripwire.2": "<ltlangkey>tooltip.scp.utils.tm_implant_death</ltlangkey>",
+    "tooltip.scp.tm_implant_tripwire.0": "<ltlangkey>tooltip.scp.utils.tm_implant_info</ltlangkey>",
+
+    "tooltip.always.scp.tm_implant_world_suppression.0": "Abnormality can no longer destroy blocks when breaching.",
+    "tooltip.always.scp.tm_implant_world_suppression.1": "<ltlangkey>tooltip.scp.utils.tm_implant</ltlangkey>",
+    "tooltip.always.scp.tm_implant_world_suppression.2": "<ltlangkey>tooltip.scp.utils.tm_implant_death</ltlangkey>",
+    "tooltip.scp.tm_implant_world_suppressione.0": "<ltlangkey>tooltip.scp.utils.tm_implant_info</ltlangkey>",
+
     "tooltip.always.scp.containment_unit_signaler.0": "Reads the state of the above Containment Unit and emits a redstone signal based on it",
     "tooltip.scp.containment_unit_signaler.0": "Power map:",
     "tooltip.scp.containment_unit_signaler.1": "- BREACH = 15",

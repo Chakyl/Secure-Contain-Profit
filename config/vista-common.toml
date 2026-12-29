@@ -5,7 +5,7 @@
 	max_connected_size = 8
 	#Makes connected tvs just have a square aspect ratio. If you set to false cassettes will be stretched and will look worse as a result
 	square_aspect_ratio = true
-	#Whether TVs should consume Forge energy (NeoForge only).
+	#Whether TVs and projectors should consume Forge energy
 	consume_energy = false
 	#Energy consumption rate per tick when TV is powered and has a cassette.
 	# Default: 20
@@ -13,9 +13,11 @@
 	energy_consumption_rate = 20
 	#Makes TVs consume energy from the Refurbished Furnitures mod
 	use_furniture_electricity = false
+	enabled = true
+	#Swaps TV clicks: right click pauses the cassette and sneak right click ejects it
+	sneak_to_eject = false
 
 [picture_tape]
-	#Whether the picture tape (and its recipe) is enabled. Disabling hides it from the creative tab and disables its recipe.
 	enabled = true
 	#Maximum number of pictures (filled maps) a single picture tape can hold.
 	# Default: 32
@@ -23,7 +25,6 @@
 	max_entries = 32
 
 [mirror]
-	#Whether mirrors (and the crystalline item used to craft them) are enabled. Disabling hides them from creative tabs, disables the mirror recipe, and stops crystalline from dropping from elder guardians.
 	enabled = true
 	#Maximum size of connected mirrors (in blocks). Set to 1 to disable multi-block mirrors.
 	# Default: 8
@@ -51,8 +52,21 @@
 	send_viewed_chunks = 4
 	#Server loads chunks that are near a far away view finder linked to a tv that's close to at least 1 player. Will increase server strain
 	load_viewed_chunks = false
+	enabled = true
 
-[drops]
+[projector]
+	enabled = true
+	#In degrees. Default increases 1 block in size per depth
+	# Default: 53.13010025024414
+	# Range: 1.0 ~ 90.0
+	fov = 53.13010025024414
+	#Image projecting range, in blocks
+	# Default: 28
+	# Range: 1 ~ 64
+	max_range = 28
+
+[cassettes]
+	enabled = true
 	#Whether creepers should drop tapes when killed by the pillagers.
 	creeper_drop = true
 	#Whether loot chests could contain cassette tapes.
